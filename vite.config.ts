@@ -36,7 +36,7 @@ export default defineConfig({
     sanitizeMalformedRequestUrls(),
     sveltekit({
       preprocess: vitePreprocess(),
-      adapter: adapter(),
+      adapter: adapter({ worker: false }),
       alias: {
         $types: 'src/types',
         $lib: 'src/lib',
