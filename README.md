@@ -3,7 +3,7 @@
 Short for "automate or not", this web app is:
 
 - A calculator based on [xkcd #1205](https://xkcd.com/1205/)
-- An excuse to learn some SvelteKit, Tailwind, and Cloudflare Pages
+- An excuse to learn some SvelteKit, Tailwind, and Cloudflare Workers
 
 The source code here is [MIT licensed](./LICENSE.md). The xkcd web comic is a work by Randall Monroe
 under a [Creative Commons Attribution-NonCommercial 2.5 License](https://xkcd.com/license.html). The
@@ -30,10 +30,10 @@ npm run check
 npm run build
 ```
 
-## Deployment (Cloudflare Pages)
+## Deployment (Cloudflare Workers)
 
-This app uses the SvelteKit Cloudflare adapter (`@sveltejs/adapter-cloudflare`) and includes a
-[`wrangler.toml`](./wrangler.toml) with an explicit compatibility date and Worker entrypoint.
+This app uses the SvelteKit Cloudflare adapter (`@sveltejs/adapter-cloudflare`) configured for
+static-assets-only deployment on Cloudflare Workers via [`wrangler.toml`](./wrangler.toml).
 
-Cloudflare Pages should build with standard npm install/build steps and does not require
-`--force`/`--legacy-peer-deps`.
+Cloudflare Workers Builds should build with standard npm install/build steps (`npm run build`)
+and deploy with `npx wrangler deploy`, without requiring `--force`/`--legacy-peer-deps`.

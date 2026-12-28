@@ -1,3 +1,5 @@
 name = "autonot"
-compatibility_date = "2026-04-21"
-pages_build_output_dir = ".svelte-kit/cloudflare"
+compatibility_date = "2026-12-28"
+
+[assets]
+not_found_handling = "single-page-application"
